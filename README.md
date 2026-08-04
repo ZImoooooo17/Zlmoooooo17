@@ -82,6 +82,7 @@ React · Pandas · GeoPandas · Scikit-learn · XGBoost · SHAP · PySAL
 
 **Tools**  
 Git · GitHub · VS Code · Cursor · LaTeX
+
 ---
 ## 🌱 Current Focus
 
