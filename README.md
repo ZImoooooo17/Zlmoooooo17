@@ -57,54 +57,32 @@ React · JavaScript · Mapbox GL JS · OpenStreetMap
 🌐 Live Demo: https://casmulder2003.github.io/london-heritage-explorer/
 
 ---
-
 ## 💼 Core Capabilities
 
-### Product
+**Product**  
+User Research · Requirement Analysis · User Journey Mapping · Product Design · Cross-functional Collaboration
 
-- User Research
-- Requirement Analysis
-- Product Design
-- Journey Mapping
-- Cross-functional Collaboration
+**Data & Analytics**  
+Data Analysis · Statistical Modelling · Machine Learning · Explainable AI · Experimental Design
 
-### Data & Analytics
+**Domain Experience**  
+Financial Analytics · Urban Analytics · Spatial Data Science
 
-- Python
-- SQL
-- Statistical Modelling
-- Machine Learning
-- Explainable AI
-
-### Domain Experience
-
-- AI Product
-- Financial Analytics
-- Urban Analytics
-- Spatial Data Science
+**AI Product**  
+Prompt Engineering · LLM Applications · AI Workflow Design
 
 ---
-
 ## 🛠 Tech Stack
 
-**Languages**
-
+**Languages**  
 Python · SQL · JavaScript
 
-**Frameworks & Libraries**
-
+**Frameworks & Libraries**  
 React · Pandas · GeoPandas · Scikit-learn · XGBoost · SHAP · PySAL
 
-**Spatial**
-
-QGIS · ArcGIS Pro · Mapbox GL JS
-
-**Tools**
-
+**Tools**  
 Git · GitHub · VS Code · Cursor · LaTeX
-
 ---
-
 ## 🌱 Current Focus
 
 - AI Product Management
